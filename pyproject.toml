@@ -1,0 +1,8 @@
+[project]
+name = "genbi-backend"
+version = "1.0.0"
+description = "GenBI Generative AI Business Intelligence Platform"
+requires-python = ">=3.10"
+
+[tool.vercel]
+entrypoint = "backend.main:app"
